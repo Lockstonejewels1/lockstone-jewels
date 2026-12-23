@@ -28,7 +28,7 @@ Lab-grown diamonds have the same chemical composition and crystal structure as n
 - Avoid exposure to harsh household chemicals.
 
 ## Christmas Diamond Jewelry Gift Guide 2026
-
+[![Christmas Diamond Jewelry Gift Guide 2026 - Lockstone Jewels](IMAGE-FILENAME)](https://lockstonejewels.com/pages/lab-grown-diamond-christmas-gifts)
 Diamond jewelry makes a meaningful Christmas gift for celebrating relationships and special memories.
 
 Christmas offers at Lockstone Jewels:
